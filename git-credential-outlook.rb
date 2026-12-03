@@ -74,8 +74,8 @@ class GitCredentialOutlook < Formula
   end
 
   resource "shtab" do
-    url "https://files.pythonhosted.org/packages/a5/a4/d4041a7116107b491d071c60d331dbc5ee37e9ab1daf8be0fb47becd0bb3/shtab-1.14.0.tar.gz"
-    sha256 "ff101043cdee47828918062a1c56b047569d3592b856aa62638ffada5567c6eb"
+    url "https://files.pythonhosted.org/packages/a7/b1/ba6b6acb7c792d9eff507525a48b1c50c8d3bac5dd44c6f68ddc6782e05d/shtab-1.14.1.tar.gz"
+    sha256 "b05d36b83f4ac8887efae49c722f4feaa5b5529c700c365646ed78975cedd17b"
   end
 
   resource "urllib3" do

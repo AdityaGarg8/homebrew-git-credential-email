@@ -3,8 +3,8 @@ class GitCredentialAol < Formula
 
   desc "Git credential helper to get OAuth2.0 token for AOL accounts"
   homepage "https://github.com/AdityaGarg8/git-credential-email"
-  url "https://github.com/AdityaGarg8/git-credential-email/archive/refs/tags/v5.9.5.tar.gz"
-  sha256 "883996bc82fb627ff6df7787df41d199b52562a7990a68270adc2402c8c67d0f"
+  url "https://github.com/AdityaGarg8/git-credential-email/archive/refs/tags/v5.9.6.tar.gz"
+  sha256 "3f446a4647e3bf1abfdb787a14e0970376c4f1939641354165a4fdf4b3a0ada7"
   license "Apache-2.0"
 
   depends_on "python@3.14"

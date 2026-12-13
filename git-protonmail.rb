@@ -3,8 +3,8 @@ class GitProtonmail < Formula
 
   desc "Git helper to use ProtonMail API to send emails"
   homepage "https://github.com/AdityaGarg8/git-credential-email"
-  url "https://github.com/AdityaGarg8/git-credential-email/archive/refs/tags/v5.9.5.tar.gz"
-  sha256 "883996bc82fb627ff6df7787df41d199b52562a7990a68270adc2402c8c67d0f"
+  url "https://github.com/AdityaGarg8/git-credential-email/archive/refs/tags/v5.9.6.tar.gz"
+  sha256 "3f446a4647e3bf1abfdb787a14e0970376c4f1939641354165a4fdf4b3a0ada7"
   license "GPL-3.0-only"
 
   depends_on "rust" => :build

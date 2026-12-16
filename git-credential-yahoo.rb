@@ -59,8 +59,8 @@ class GitCredentialYahoo < Formula
   end
 
   resource "qrcode" do
-    url "https://files.pythonhosted.org/packages/8f/b2/7fc2931bfae0af02d5f53b174e9cf701adbb35f39d69c2af63d4a39f81a9/qrcode-8.2.tar.gz"
-    sha256 "35c3f2a4172b33136ab9f6b3ef1c00260dd2f66f858f24d88418a015f446506c"
+    url "https://files.pythonhosted.org/packages/8a/0b/99b0ad7bdc0584671d8ba3f3d2a5ef44b330b848e6ef68b67cdef32ef3b8/qrcode-8.3.tar.gz"
+    sha256 "9af5188109df722bd6b629bc66753d863f4c14023f4bf6086720b4e0d0a15155"
   end
 
   resource "requests" do
